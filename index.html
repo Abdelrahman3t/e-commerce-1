@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopfy</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <section class="background py-4">
+
+    <div class="container position-relative">
+      <nav class="navbar mb-4 border-bottom  px-3">
+        <div class="d-flex justify-content-between w-100 align-items-center">
+          <span class="navbar-brand mb-0 h1 fs-3 text-uppercase fw-semibold">shopify</span>
+          <i class="fa-solid fa-basket-shopping fa-xl"><sup class="total-products">0</sup></i>
+        </div>
+      </nav>
+      <div class="row g-6 align-items-start ">
+        <div class="col-md-8   list ">
+
+        </div>
+
+        <div class="col-md-3  offset-md-1 cart ">
+          <div class=" p-3 shadow rounded bg-white " id="all-cart-items">
+            <h4 class="text-capitalize">your cart items</h4>
+            <div class="emptyCart">
+              <img src="images/illustration-empty-cart.svg" alt="">
+              <p class=" fw-medium">Your added items will appear here</p>
+            </div>
+            <button class="text-capitalize btn bg-primary text-light">total price: <span class="badge">0</span></button>
+          </div>
+        </div>
+      </div>
+
+
+
+    </div>
+  </section>
+
+  <!-- loading spinner -->
+
+  <div class="loading d-none">
+    <div class="sk-fading-circle">
+      <div class="sk-circle1 sk-circle"></div>
+      <div class="sk-circle2 sk-circle"></div>
+      <div class="sk-circle3 sk-circle"></div>
+      <div class="sk-circle4 sk-circle"></div>
+      <div class="sk-circle5 sk-circle"></div>
+      <div class="sk-circle6 sk-circle"></div>
+      <div class="sk-circle7 sk-circle"></div>
+      <div class="sk-circle8 sk-circle"></div>
+      <div class="sk-circle9 sk-circle"></div>
+      <div class="sk-circle10 sk-circle"></div>
+      <div class="sk-circle11 sk-circle"></div>
+      <div class="sk-circle12 sk-circle"></div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
